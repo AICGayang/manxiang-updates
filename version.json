@@ -1,22 +1,22 @@
 {
-  "version": "3.3.9",
-  "notes": "# 漫想+ 桌面版更新说明\n\n版本号：v3.3.9\n发布日期：2026-11-17\n\n本次更新：\n\n1. 论次视频模型S2.5调整\n- 前端模型名称保持不变，后端模型切换为 `ty25-sd25proc2-720p`。\n- 模型分辨率由固定1080P调整为固定720P。\n\n2. 费用与兼容性\n- 生成费用预估调整为约 `⚡7.85/条`。\n- 旧项目中的1080P模型配置会自动迁移到新的720P模型。",
-  "published_at": "2026-11-17",
+  "version": "3.4.2",
+  "notes": "# 漫想+ 桌面版更新说明\n\n版本号：v3.4.2\n发布日期：2026-12-11\n\n本次更新：\n\n1. 图片与视频模型\n- 新增「漫想图片3」，支持 1K、2K、4K、8K、最多 10 张参考图，以及背景和思考强度选项。\n- 新增「快乐万」视频模型，支持 480P、720P 和 5–45 秒时长。\n- 图片模型菜单按系列分组，生成按钮显示适用模型的预估费用。\n- 批量生成、分镜、智能体和 MCP 生图同步传递新增图片参数。\n\n2. Mac 应用内更新\n- Mac 版支持在设置中检查更新、下载安装更新包，并在安装完成后自动重启。\n- 更新时显示下载进度，并提示先保存当前项目。\n- 分别提供 Intel 和 Apple 芯片版本的安装包与更新包。\n\n3. Mac 安装与更新验证\n- Mac 安装包接入苹果开发者签名与公证流程。\n- 应用内更新使用签名验证，更新包验证失败时停止安装。\n\n4. 兼容与稳定性\n- 保留 Windows 原有的应用内更新流程。\n- 修复构建配置对缺失 TypeScript 基础配置文件的引用。\n\nMac 旧版本用户需手动安装一次本版本，后续版本可通过应用内更新升级。\n本次采用完整应用更新，安装完成后需要重启。",
+  "published_at": "2026-12-11",
   "platforms": {
     "windows-x86_64": {
-      "installer_url": "https://github.com/AICGayang/manxiang-updates/releases/download/v3.3.9/manxiang-canvas-ui_3.3.9_windows-x64-setup.exe",
-      "proxy_installer_url": "https://gh-proxy.com/https://github.com/AICGayang/manxiang-updates/releases/download/v3.3.9/manxiang-canvas-ui_3.3.9_windows-x64-setup.exe",
-      "sha256": "51CCCEBF7CC9FE592E0CF71470E340249779C4E55A8559224AD12AC29C012E63"
+      "installer_url": "https://github.com/AICGayang/manxiang-updates/releases/download/v3.4.2/manxiang-canvas-ui_3.4.2_windows-x64-setup.exe",
+      "proxy_installer_url": "https://gh-proxy.com/https://github.com/AICGayang/manxiang-updates/releases/download/v3.4.2/manxiang-canvas-ui_3.4.2_windows-x64-setup.exe",
+      "sha256": "C77653F7C8DFBD408E236F2008257EBD4D396028FCE8F7522B9060D4BD9AC5FC"
     },
     "darwin-x86_64": {
-      "installer_url": "https://github.com/AICGayang/manxiang-updates/releases/download/v3.3.9/manxiang-canvas-ui_3.3.9_darwin-x86_64.dmg",
-      "proxy_installer_url": "https://gh-proxy.com/https://github.com/AICGayang/manxiang-updates/releases/download/v3.3.9/manxiang-canvas-ui_3.3.9_darwin-x86_64.dmg",
-      "sha256": "11E5143B67FE2FF669CC11D63097328E768AFF7B23F944B204CF3194CC54F5B7"
+      "installer_url": "https://github.com/AICGayang/manxiang-updates/releases/download/v3.4.2/manxiang-canvas-ui_3.4.2_darwin-x86_64.dmg",
+      "proxy_installer_url": "https://gh-proxy.com/https://github.com/AICGayang/manxiang-updates/releases/download/v3.4.2/manxiang-canvas-ui_3.4.2_darwin-x86_64.dmg",
+      "sha256": "7BC6D3BBA7F733A12C08E11D85F1FC37298BD3FA4B57973BC3C16D2B2E715C29"
     },
     "darwin-aarch64": {
-      "installer_url": "https://github.com/AICGayang/manxiang-updates/releases/download/v3.3.9/manxiang-canvas-ui_3.3.9_darwin-aarch64.dmg",
-      "proxy_installer_url": "https://gh-proxy.com/https://github.com/AICGayang/manxiang-updates/releases/download/v3.3.9/manxiang-canvas-ui_3.3.9_darwin-aarch64.dmg",
-      "sha256": "CD1E3A77217A7515A9A16945AA839C9C81AA8E4224FE09CE10785C51AE2E7161"
+      "installer_url": "https://github.com/AICGayang/manxiang-updates/releases/download/v3.4.2/manxiang-canvas-ui_3.4.2_darwin-aarch64.dmg",
+      "proxy_installer_url": "https://gh-proxy.com/https://github.com/AICGayang/manxiang-updates/releases/download/v3.4.2/manxiang-canvas-ui_3.4.2_darwin-aarch64.dmg",
+      "sha256": "CB7BF91F6957E10536E31AAA10FA278B17EE3E6140658CF7C39CF33FA96C352D"
     }
   }
 }
