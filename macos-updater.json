@@ -1,15 +1,15 @@
 {
-  "version": "3.4.2",
-  "notes": "# 漫想+ 桌面版更新说明\n\n版本号：v3.4.2\n发布日期：2026-12-11\n\n本次更新：\n\n1. 图片与视频模型\n- 新增「漫想图片3」，支持 1K、2K、4K、8K、最多 10 张参考图，以及背景和思考强度选项。\n- 新增「快乐万」视频模型，支持 480P、720P 和 5–45 秒时长。\n- 图片模型菜单按系列分组，生成按钮显示适用模型的预估费用。\n- 批量生成、分镜、智能体和 MCP 生图同步传递新增图片参数。\n\n2. Mac 应用内更新\n- Mac 版支持在设置中检查更新、下载安装更新包，并在安装完成后自动重启。\n- 更新时显示下载进度，并提示先保存当前项目。\n- 分别提供 Intel 和 Apple 芯片版本的安装包与更新包。\n\n3. Mac 安装与更新验证\n- Mac 安装包接入苹果开发者签名与公证流程。\n- 应用内更新使用签名验证，更新包验证失败时停止安装。\n\n4. 兼容与稳定性\n- 保留 Windows 原有的应用内更新流程。\n- 修复构建配置对缺失 TypeScript 基础配置文件的引用。\n\nMac 旧版本用户需手动安装一次本版本，后续版本可通过应用内更新升级。\n本次采用完整应用更新，安装完成后需要重启。",
+  "version": "3.4.3",
+  "notes": "# 漫想+ 桌面版更新说明\n\n版本号：v3.4.3\n发布日期：2026-12-12\n\n本次更新：\n\n1. 新增「漫想图片3」\n- 支持 1K、2K、4K 和 8K 分辨率。\n- 最多支持 10 张参考图。\n- 新增背景模式和思考强度参数。\n- 生成按钮根据分辨率显示对应的预估费用。\n\n2. 优化「漫想图片」模型选择\n- 将漫想图片系列整理为统一母选项。\n- 支持 PRO、1、2、2.1 和 3 等子选项，模型切换更加清晰。\n\n3. 新增「快乐万」视频模型\n- 支持 480P、720P 分辨率和 5–45 秒时长。\n- 生成按钮根据分辨率与时长显示对应的预估费用。\n- 专用线路与普通线路使用一致的模型能力。\n\n4. 模型调用兼容\n- 批量生成、分镜、智能体和 MCP 生图同步支持新增图片模型参数。\n- 补充新增模型的请求参数、参考素材限制和模型名称兼容映射。",
   "pub_date": "2026-12-11T00:00:00Z",
   "platforms": {
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYXRwMVlrbHRnK3FDeGtqYUxoTVBwdE1UU2Y5Z0lvbXkxSVJxMnkxdFYrSldseXAzOXZCaGs2MUZJR2lGQnlJbTgrTVBEUDZzNVY1RGdVUFlHd1UzaG5JQmlCaW1DNWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkwNTQ0CWZpbGU6bWFueGlhbmctY2FudmFzLXVpXzMuNC4yX2Rhcndpbi14ODZfNjQuYXBwLnRhci5negpSN2xRYkl1aHZvanpJa0NHN2lVU0JCUWlzU3hoWnNlYVBtQ1JpYnJzY2RTRS9GMXB6d1FwQ2pqK1FYK2FBUGVoU2pKdnZEdjU5cCtoMGdBUmhCSHhCUT09Cg==",
-      "url": "https://gh-proxy.com/https://github.com/AICGayang/manxiang-updates/releases/download/v3.4.2/manxiang-canvas-ui_3.4.2_darwin-x86_64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYXRwMVlrbHRnK29uY3d6dGhKRHVXclNNR2FEWnFmMmZ2d1craWVkWGd4Sm5SWjhKUUxDYWpKYXl1Y0RRczJsZnY1blVvc1hhaWZidm4yQWNiUFAvSWxvN1pWTjlhV2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA1ODUzCWZpbGU6bWFueGlhbmctY2FudmFzLXVpXzMuNC4zX2Rhcndpbi14ODZfNjQuYXBwLnRhci5negpGdTJIZFdMdDNRdFVlUUdabkkwV00vaHp5NWxTL1Nac0dJUWgxREJVRko1VjlaR0x6V2dFV0pUZ3lJUGpWdlZzNllFRTlpNHRVWk4rZjU1N1ExcGJDUT09Cg==",
+      "url": "https://gh-proxy.com/https://github.com/AICGayang/manxiang-updates/releases/download/v3.4.3/manxiang-canvas-ui_3.4.3_darwin-x86_64.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYXRwMVlrbHRnK3U0aElTQjYxZ3YyMEQzQlE4R3ZjNWhIWkVJSUN1UUVDbDJXbTNIK2dTTy8veGtoVVFaeUI2aUtJYk5SdDRhK3ovdTBIS25VcDdWYVVmeGZEWi9mZGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkwNTQ2CWZpbGU6bWFueGlhbmctY2FudmFzLXVpXzMuNC4yX2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oKeDZyWDl3RmtwQXZyOU9CK0RheWRZWkdQb3haTmFlUG9WZFlrb0Y3dCtvS2RScTgvZHI1RGphL25rVGp2MnM0di9EVEZ0SGd6akJjWnJTSE9PTS9iQmc9PQo=",
-      "url": "https://gh-proxy.com/https://github.com/AICGayang/manxiang-updates/releases/download/v3.4.2/manxiang-canvas-ui_3.4.2_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYXRwMVlrbHRnK21ta05rSGVLRSttY2IzRk1GYXlvSnU4WnJ2Zk95dVhLSHJFeE43cTU4R0F3OWJpczY2bXNSQWZYZm9NaGlDVk5VSnRsaGtoOVZuOHB6OU1JekdWL1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA1ODU1CWZpbGU6bWFueGlhbmctY2FudmFzLXVpXzMuNC4zX2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oKMWl3aXQ0OExqQ2RvVjEyeFdNdDkrc2FoQWhySmhVOXJuT0JBY2RWNm9qeUhDZmhkZzJOUEVuYUJvTjl2Q1gya0ZCMDR3ZmQwWVlFR3hlS0c5V2RrRGc9PQo=",
+      "url": "https://gh-proxy.com/https://github.com/AICGayang/manxiang-updates/releases/download/v3.4.3/manxiang-canvas-ui_3.4.3_darwin-aarch64.app.tar.gz"
     }
   }
 }

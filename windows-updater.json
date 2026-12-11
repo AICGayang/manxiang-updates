@@ -1,11 +1,11 @@
 {
-  "version": "3.4.2",
-  "notes": "# 漫想+ 桌面版更新说明\n\n版本号：v3.4.2\n发布日期：2026-12-11\n\n本次更新：\n\n1. 图片与视频模型\n- 新增「漫想图片3」，支持 1K、2K、4K、8K、最多 10 张参考图，以及背景和思考强度选项。\n- 新增「快乐万」视频模型，支持 480P、720P 和 5–45 秒时长。\n- 图片模型菜单按系列分组，生成按钮显示适用模型的预估费用。\n- 批量生成、分镜、智能体和 MCP 生图同步传递新增图片参数。\n\n2. Mac 应用内更新\n- Mac 版支持在设置中检查更新、下载安装更新包，并在安装完成后自动重启。\n- 更新时显示下载进度，并提示先保存当前项目。\n- 分别提供 Intel 和 Apple 芯片版本的安装包与更新包。\n\n3. Mac 安装与更新验证\n- Mac 安装包接入苹果开发者签名与公证流程。\n- 应用内更新使用签名验证，更新包验证失败时停止安装。\n\n4. 兼容与稳定性\n- 保留 Windows 原有的应用内更新流程。\n- 修复构建配置对缺失 TypeScript 基础配置文件的引用。\n\nMac 旧版本用户需手动安装一次本版本，后续版本可通过应用内更新升级。\n本次采用完整应用更新，安装完成后需要重启。",
+  "version": "3.4.3",
+  "notes": "# 漫想+ 桌面版更新说明\n\n版本号：v3.4.3\n发布日期：2026-12-12\n\n本次更新：\n\n1. 新增「漫想图片3」\n- 支持 1K、2K、4K 和 8K 分辨率。\n- 最多支持 10 张参考图。\n- 新增背景模式和思考强度参数。\n- 生成按钮根据分辨率显示对应的预估费用。\n\n2. 优化「漫想图片」模型选择\n- 将漫想图片系列整理为统一母选项。\n- 支持 PRO、1、2、2.1 和 3 等子选项，模型切换更加清晰。\n\n3. 新增「快乐万」视频模型\n- 支持 480P、720P 分辨率和 5–45 秒时长。\n- 生成按钮根据分辨率与时长显示对应的预估费用。\n- 专用线路与普通线路使用一致的模型能力。\n\n4. 模型调用兼容\n- 批量生成、分镜、智能体和 MCP 生图同步支持新增图片模型参数。\n- 补充新增模型的请求参数、参考素材限制和模型名称兼容映射。",
   "pub_date": "2026-12-11T00:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYXRwMVlrbHRnK2pHaEZBakpSMXR4RGZVRXdiMW1WWnhwRFQvQkNVTDVod0dhTm0yZWR1cUNyUFNpRmhsN1lNcFh4aEkzT0lkTG5uc1pZQUxBamcyTFVBYmU4ejNEeUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkyNjU2CWZpbGU65ryr5oOzKyDnlLvluINVSV8zLjQuMl94NjQtc2V0dXAuZXhlCjdhemdkT2I4enRNaXZrWThWNk5CencyVjJ0QjlDbWt4cHVPcG5SbnlUQXlZYmJ1UURMdWcrWS93Ti9uN3pXSllSWi9GaGRiSGlKeDJnNG8ySEl6N0RRPT0K",
-      "url": "https://gh-proxy.com/https://github.com/AICGayang/manxiang-updates/releases/download/v3.4.2/manxiang-canvas-ui_3.4.2_windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYXRwMVlrbHRnK2tlVWQzNHhqcEx6Y3kzSWU3VndTNkYyM1ozV0FLb2l3d21ZTFllWDgyUDlScy95YTJna21YUERydjJLbE5teWFtdVdNejRvdlNmMVFKdGdKRGFQblFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA2NDU5CWZpbGU65ryr5oOzKyDnlLvluINVSV8zLjQuM194NjQtc2V0dXAuZXhlCjI4b2V4QlF5b2ZzVStlbmpjc3NXelpXUHkxZmpkVmJuNE1vaGFSS1d4dmZzZTVqczFKVlVkNi83VVdEcm03VGpaNis3WjhZSDZiYm9mS3FBQndxZEJ3PT0K",
+      "url": "https://gh-proxy.com/https://github.com/AICGayang/manxiang-updates/releases/download/v3.4.3/manxiang-canvas-ui_3.4.3_windows-x64-setup.exe"
     }
   }
 }
